@@ -1,0 +1,12 @@
+{
+  echo "=== ls -la ~ ==="
+  ls -la ~
+  echo -e "\n=== ps aux | head -10 ==="
+  ps aux | head -10
+  echo -e "\n=== df -h ==="
+  df -h
+  echo -e "\n=== free -h ==="
+  free -h
+} > Linux/commands_output.txt
+
+git add Linux/ && git commit -m "docs: add system profile and Linux command outputs"
