@@ -1,9 +1,9 @@
+<!-- Animated Header SVG -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:7e22ce,100:ec4899&height=210§ion=header&text=DeveloperPortfolio&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Vaishnavi%20Sharma%20%E2%80%A2%20Roll%20No%3A%202601060106%20%E2%80%A2%20K.R.%20Mangalam%20University&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="DeveloperPortfolio Header" />
+</div>
 
-# 🚀 DeveloperPortfolio
-
-### Vaishnavi Sharma • Roll No: `2601060106`
-**K.R. Mangalam University (Session 2025–2026)**
+<div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-sharmavashnavi45--lgtm-181717?style=for-the-badge&logo=github)](https://github.com/sharmavashnavi45-lgtm)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaishnavi%20Sharma-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vaishnavi-sharma-106808430)
@@ -15,7 +15,7 @@
 
 ## 👋 About This Portfolio
 
-Welcome to my **DeveloperPortfolio** repository! This capstone project showcases hands-on work across **Linux system administration**, **Bash automation**, **Git & GitHub workflows**, **REST API data handling**, and **developer career planning**.
+Welcome to my **DeveloperPortfolio** repository! This capstone project demonstrates hands-on work across **Linux system administration**, **Bash automation**, **Git & GitHub workflows**, **REST API data handling**, and **developer career planning**.
 
 ---
 
@@ -59,3 +59,8 @@ Welcome to my **DeveloperPortfolio** repository! This capstone project showcases
 * **GitHub Profile:** https://github.com/sharmavashnavi45-lgtm
 * **LinkedIn Profile:** https://www.linkedin.com/in/vaishnavi-sharma-106808430
 * **GitHub Pages Website:** https://sharmavashnavi45-lgtm.github.io/DeveloperPortfolio/
+
+<!-- Animated Footer SVG -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:7e22ce,100:1d4ed8&height=120§ion=footer&text=Built%20by%20Vaishnavi%20Sharma%20%E2%80%A2%202025-2026&fontSize=16&fontColor=ffffff&fontAlignY=68" width="100%" alt="DeveloperPortfolio Footer" />
+</div>
