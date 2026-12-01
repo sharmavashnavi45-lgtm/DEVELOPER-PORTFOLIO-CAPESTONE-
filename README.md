@@ -1,9 +1,17 @@
-<!-- Animated Header SVG -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:7e22ce,100:ec4899&height=210§ion=header&text=DeveloperPortfolio&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Vaishnavi%20Sharma%20%E2%80%A2%20Roll%20No%3A%202601060106%20%E2%80%A2%20K.R.%20Mangalam%20University&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="DeveloperPortfolio Header" />
-</div>
 
-<div align="center">
+<!-- Header Banner -->
+<table width="100%">
+  <tr>
+    <td align="center" bgcolor="#1d4ed8">
+      <br />
+      <h1>🚀 DeveloperPortfolio</h1>
+      <p><strong>Vaishnavi Sharma</strong> • Roll No: <code>2601060106</code></p>
+      <p>K.R. Mangalam University • Academic Session 2025–2026</p>
+      <br />
+    </td>
+  </tr>
+</table>
 
 [![GitHub](https://img.shields.io/badge/GitHub-sharmavashnavi45--lgtm-181717?style=for-the-badge&logo=github)](https://github.com/sharmavashnavi45-lgtm)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaishnavi%20Sharma-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vaishnavi-sharma-106808430)
@@ -15,7 +23,7 @@
 
 ## 👋 About This Portfolio
 
-Welcome to my **DeveloperPortfolio** repository! This capstone project showcases hands-on work across **Linux system administration**, **Bash automation**, **Git & GitHub workflows**, **REST API data handling**, and **developer career planning**.
+Welcome to my **DeveloperPortfolio** repository! This capstone project demonstrates hands-on work across **Linux system administration**, **Bash automation**, **Git & GitHub workflows**, **REST API data handling**, and **developer career planning**.
 
 ---
 
@@ -38,29 +46,4 @@ Welcome to my **DeveloperPortfolio** repository! This capstone project showcases
 | **[`Linux/`](Linux/)** | 🐧 Linux Commands & System Docs | [`system_profile.md`](Linux/system_profile.md) • [`commands_output.txt`](Linux/commands_output.txt) |
 | **[`ShellScripts/`](ShellScripts/)** | ⚙️ Shell Scripting & Automation | [`sysinfo.sh`](ShellScripts/sysinfo.sh) • [`sysinfo_output.txt`](ShellScripts/sysinfo_output.txt) • [`backup.sh`](ShellScripts/backup.sh) |
 | **[`API/`](API/)** | 🌐 GitHub & REST API Interaction | [`github_profile.json`](API/github_profile.json) • [`sample_posts.json`](API/sample_posts.json) • [`api_summary.md`](API/api_summary.md) |
-| **[`Portfolio/`](Portfolio/)** & Root | 🎯 Portfolio & Career Roadmap | [`resume.pdf`](Portfolio/resume.pdf) • [`learning_roadmap.md`](Portfolio/learning_roadmap.md) • [`index.html`](index.html) • [`.gitignore`](.gitignore) |
-
----
-
-## 📸 Screenshots & Verification
-
-* **Backup Script Execution:** [`Screenshots/backup_demo.png`](Screenshots/backup_demo.png)
-* **GitHub Profile:** [`Screenshots/github_profile.png`](Screenshots/github_profile.png)
-* **LinkedIn Profile:** [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png)
-
-![Backup Script Demo](Screenshots/backup_demo.png)
-![GitHub Profile](Screenshots/github_profile.png)
-![LinkedIn Profile](Screenshots/linkedin_profile.png)
-
----
-
-## 🔗 Quick Links
-
-* **GitHub Profile:** https://github.com/sharmavashnavi45-lgtm
-* **LinkedIn Profile:** https://www.linkedin.com/in/vaishnavi-sharma-106808430
-* **GitHub Pages Website:** https://sharmavashnavi45-lgtm.github.io/DeveloperPortfolio/
-
-<!-- Animated Footer SVG -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:7e22ce,100:1d4ed8&height=120§ion=footer&text=Built%20by%20Vaishnavi%20Sharma%20%E2%80%A2%202025-2026&fontSize=16&fontColor=ffffff&fontAlignY=68" width="100%" alt="DeveloperPortfolio Footer" />
-</div>
+| **[`Portfolio/`](Portfolio/)** & Root | 🎯 Portfolio & Career Roadmap | [`resume.pdf`](Portfolio/resume.pdf) • [`learning_roadmap.md`](Portfolio/
