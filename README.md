@@ -15,7 +15,7 @@
 
 ## 👋 About This Portfolio
 
-Welcome to my **DeveloperPortfolio** repository! This capstone project demonstrates hands-on work across **Linux system administration**, **Bash automation**, **Git & GitHub workflows**, **REST API data handling**, and **developer career planning**.
+Welcome to my **DeveloperPortfolio** repository! This capstone project showcases hands-on work across **Linux system administration**, **Bash automation**, **Git & GitHub workflows**, **REST API data handling**, and **developer career planning**.
 
 ---
 
@@ -31,14 +31,14 @@ Welcome to my **DeveloperPortfolio** repository! This capstone project demonstra
 
 ---
 
-## 📂 Repository Sections
+## 📂 Repository Sections & Linked Files
 
-| Section Folder | Focus Area | Key Deliverables |
+| Section Folder | Focus Area | Linked Deliverables |
 | :--- | :--- | :--- |
-| **`Linux/`** | 🐧 Linux Commands & System Docs | `system_profile.md` (hardware specs + binary conversions), `commands_output.txt` |
-| **`ShellScripts/`** | ⚙️ Shell Scripting & Automation | `sysinfo.sh`, `sysinfo_output.txt`, `backup.sh` |
-| **`API/`** | 🌐 GitHub & REST API Interaction | `github_profile.json`, `sample_posts.json`, `api_summary.md` |
-| **`Portfolio/`** & Root | 🎯 Portfolio & Career Roadmap | `resume.pdf`, `learning_roadmap.md`, `index.html` (GitHub Pages) |
+| **[`Linux/`](Linux/)** | 🐧 Linux Commands & System Docs | [`system_profile.md`](Linux/system_profile.md) • [`commands_output.txt`](Linux/commands_output.txt) |
+| **[`ShellScripts/`](ShellScripts/)** | ⚙️ Shell Scripting & Automation | [`sysinfo.sh`](ShellScripts/sysinfo.sh) • [`sysinfo_output.txt`](ShellScripts/sysinfo_output.txt) • [`backup.sh`](ShellScripts/backup.sh) |
+| **[`API/`](API/)** | 🌐 GitHub & REST API Interaction | [`github_profile.json`](API/github_profile.json) • [`sample_posts.json`](API/sample_posts.json) • [`api_summary.md`](API/api_summary.md) |
+| **[`Portfolio/`](Portfolio/)** & Root | 🎯 Portfolio & Career Roadmap | [`resume.pdf`](Portfolio/resume.pdf) • [`learning_roadmap.md`](Portfolio/learning_roadmap.md) • [`index.html`](index.html) • [`.gitignore`](.gitignore) |
 
 ---
 
