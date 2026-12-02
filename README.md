@@ -5,7 +5,7 @@
     <td align="center" bgcolor="#4f46e5">
       <br />
       <h1>🚀 DeveloperPortfolio</h1>
-      <p><strong>Vaishnavi Sharma</strong>  |  Roll No: <code>2601060106</code></p>
+      <p><strong>Vaishnavi Sharma</strong> &nbsp;|&nbsp; Roll No: <code>2601060106</code></p>
       <p><strong>K.R. Mangalam University</strong> • Session 2025–2026</p>
       <br />
     </td>
@@ -40,23 +40,22 @@
 
 ---
 
-## 🗂️ Repository Sections & Direct File Links
+## 🗂️ Repository Structure & Direct File Links
 
-| Folder | Module | Direct Links to Files |
+| Module | Folder | Direct Links to Files |
 | :--- | :--- | :--- |
-| **[`Linux/`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/tree/main/Linux)** | 🐧 **Linux & System Docs** | [`system_profile.md`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/Linux/system_profile.md) • [`commands_output.txt`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/Linux/commands_output.txt) |
-| **[`ShellScripts/`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/tree/main/ShellScripts)** | ⚡ **Shell Automation** | [`sysinfo.sh`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/ShellScripts/sysinfo.sh) • [`sysinfo_output.txt`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/ShellScripts/sysinfo_output.txt) • [`backup.sh`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/ShellScripts/backup.sh) |
-| **[`API/`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/tree/main/API)** | 🌐 **REST API Interaction** | [`github_profile.json`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/API/github_profile.json) • [`sample_posts.json`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/API/sample_posts.json) • [`api_summary.md`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/API/api_summary.md) |
-| **[`Portfolio/`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/tree/main/Portfolio)** & Root | 🎯 **Portfolio & Roadmap** | [`resume.pdf`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/Portfolio/resume.pdf) • [`learning_roadmap.md`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md) • [`index.html`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/index.html) • [`.gitignore`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/.gitignore) |
-| **[`Screenshots/`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/tree/main/Screenshots)** | 🔗 **Verification Files** | [`backup_demo.png`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/Screenshots/backup_demo.png) • [`github_profile.png`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/Screenshots/github_profile.png) • [`linkedin_profile.png`](https://github.com/sharmavashnavi45-lgtm/DeveloperPortfolio/blob/main/Screenshots/linkedin_profile.png) |
+| **Q1 — CO1** | **[`Linux/`](./Linux)** 🐧 | [`system_profile.md`](./Linux/system_profile.md) • [`commands_output.txt`](./Linux/commands_output.txt) |
+| **Q2 — CO2** | **[`ShellScripts/`](./ShellScripts)** ⚡ | [`sysinfo.sh`](./ShellScripts/sysinfo.sh) • [`sysinfo_output.txt`](./ShellScripts/sysinfo_output.txt) • [`backup.sh`](./ShellScripts/backup.sh) |
+| **Q3 — CO3** | **[`API/API/`](./API/API)** 🌐 | [`github_profile.json`](./API/API/github_profile.json) • [`sample_posts.json`](./API/API/sample_posts.json) • [`api_summary.md`](./API/API/api_summary.md) |
+| **Q4 — CO4** | **[`Portfolio/`](./Portfolio)** & Root 🎯 | [`resume`](./resume) • [`learning_roadmap.md`](./Portfolio/learning_roadmap.md) • [`index.html`](./index.html) • [`.gitignore`](./.gitignore) |
 
 ---
 
 ## 🔗 Quick Links
 
-* 🐙 **GitHub Profile:** https://github.com/sharmavashnavi45-lgtm
-* 💼 **LinkedIn Profile:** https://www.linkedin.com/in/vaishnavi-sharma-106808430
-* 🌐 **Live Portfolio Website:** https://sharmavashnavi45-lgtm.github.io/DeveloperPortfolio/
+- 🐙 **GitHub Profile:** https://github.com/sharmavashnavi45-lgtm
+- 💼 **LinkedIn Profile:** https://www.linkedin.com/in/vaishnavi-sharma-106808430
+- 🌐 **Live Portfolio Website:** https://sharmavashnavi45-lgtm.github.io/DeveloperPortfolio/
 
 ---
 
@@ -69,8 +68,8 @@
       <p><strong>✨ Crafted by Vaishnavi Sharma ✨</strong></p>
       <p>Roll No: <code>2601060106</code> • K.R. Mangalam University • 2025–2026</p>
       <p>
-        <a href="https://github.com/sharmavashnavi45-lgtm">🐙 GitHub</a>  • 
-        <a href="https://www.linkedin.com/in/vaishnavi-sharma-106808430">💼 LinkedIn</a>  • 
+        <a href="https://github.com/sharmavashnavi45-lgtm">🐙 GitHub</a> &nbsp;•&nbsp;
+        <a href="https://www.linkedin.com/in/vaishnavi-sharma-106808430">💼 LinkedIn</a> &nbsp;•&nbsp;
         <a href="https://sharmavashnavi45-lgtm.github.io/DeveloperPortfolio/">🌐 GitHub Pages</a>
       </p>
       <br />
